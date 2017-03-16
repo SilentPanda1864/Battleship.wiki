@@ -4,4 +4,8 @@ As mentioned previously the game will be based around an Age of Empires theme so
 
 ![](http://cdn.akamai.steamstatic.com/steam/apps/355950/ss_7a0842997dd6a43e21a8f39a183f6b44b705dfc5.600x338.jpg?t=1486591325)
 
-Looking at the image above we will use the bottom part of the screen 
+Looking at the image above we will use the bottom section of the screen to store all of the players current ships they have left and how many hits each of those ships has received. 
+
+The top section of the image shows the players resources in Age of Empires, for Age of Battleships we will use this are as a way to pause or quit the current game. 
+
+In between these two sections we will split the screen, on one half having where the players ships are located within the grid 
