@@ -1,7 +1,7 @@
 The user interface of the game we will use a basic design that will allow for all user of any age to feel comfortable playing the game but to also make it easy to navigate the interface.
 
 As mentioned previously the game will be based around an Age of Empires theme so the user interface will also take design cues from the original game to keep a consistent theme and feel across the game.
-
+![](Resources/images/hqdefault.jpg)
 
 Looking at the image above we will use the bottom section of the screen to store all of the players current ships they have left and how many hits each of those ships has received. 
 
