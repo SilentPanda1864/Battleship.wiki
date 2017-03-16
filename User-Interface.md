@@ -7,4 +7,4 @@ Looking at the image above we will use the bottom section of the screen to store
 
 The top section of the image shows the players resources in Age of Empires, for Age of Battleships we will use this are as a way to pause or quit the current game. 
 
-In between these two sections we will split the screen, on one half having where the players ships are located within the grid 
+In between these two sections we will split the screen, on one half having where the players ships are located within the grid and on the other half the locations were the player has guessed the opponents ships locations, this will include markers that display hits and misses. This will be similar to the image above.
