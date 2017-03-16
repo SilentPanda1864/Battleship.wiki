@@ -2,7 +2,6 @@ The user interface of the game we will use a basic design that will allow for al
 
 As mentioned previously the game will be based around an Age of Empires theme so the user interface will also take design cues from the original game to keep a consistent theme and feel across the game.
 
-![](http://cdn.akamai.steamstatic.com/steam/apps/355950/ss_7a0842997dd6a43e21a8f39a183f6b44b705dfc5.600x338.jpg?t=1486591325)
 
 Looking at the image above we will use the bottom section of the screen to store all of the players current ships they have left and how many hits each of those ships has received. 
 
