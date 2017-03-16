@@ -1,6 +1,6 @@
 Welcome to the Battleship wiki!
 
-Team Number 03
+Team Number 03  
 Members: 
  * Lucas 1001664891  
  * Craig 100571001 
