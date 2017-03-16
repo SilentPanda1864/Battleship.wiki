@@ -6,6 +6,7 @@ The ship sizes are:
    * 1 ship that covers 4 squares  
    * 1 ship that covers 3 squares
    * 2 ship that covers 2 squares
+
 When placing the ships, the players cannot place a ship over another ship. 
 Each turn, the players get one shot to place in the grid in an attempt to hit one of the enemies battleships.
 The players can place the shot anywhere in the grid, as long as they have not already shot there on a previous turn
