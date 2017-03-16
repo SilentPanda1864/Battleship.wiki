@@ -11,6 +11,6 @@ We are aiming to have our first release of Age of Battleships on PC although we 
 
 Age of Battleships will be kept to a 2D look while the game will be themed from the game Age of Empires. Mostly using ships from the game and having a themed menu screen.
 
-# _Audio Style_
+## _Audio Style_
 
 Age of Battleships will have background music from the game Age of Empires. As the game progresses and ships begin to sink the intensity of the music will increase. Sound effect will also be used for hits, misses and sinking of battleships.
