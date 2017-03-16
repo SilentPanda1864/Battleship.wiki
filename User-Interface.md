@@ -4,4 +4,4 @@ As mentioned previously the game will be based around an Age of Empires theme so
 
 ![](http://cdn.akamai.steamstatic.com/steam/apps/355950/ss_7a0842997dd6a43e21a8f39a183f6b44b705dfc5.600x338.jpg?t=1486591325)
 
-Testing
+Looking at the image above we will use the bottom part of the screen 
