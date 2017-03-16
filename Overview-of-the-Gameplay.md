@@ -11,7 +11,7 @@ We are aiming to have our first release of Age of Battleships on PC although we 
 
 ## Visual Style
 
-Age of Battleships will be kept to a 2D look while the game will be themed from the game Age of Empires. Mostly using ships from the game.
+Age of Battleships will be kept to a 2D look while the game will be themed from the game Age of Empires. Mostly using ships from the game and having a themed menu screen.
 
 # Audio Style
 
