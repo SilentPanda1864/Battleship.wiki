@@ -25,8 +25,4 @@ There are some kinds of the modes game such as single shot, triple shot, salvo s
 
 ![](Resources/Images/GameScreensAndFlow/Pic7-Fire-correct-spot.png)
 
-![](Resources/Images/GameScreensAndFlow/Pic8-Triple-Shot.png)
-
-![](Resources/Images/GameScreensAndFlow/Pic9-Play-Triple-Shot.png)
-
 ![](Resources/Images/GameScreensAndFlow/Pic10-Lost.png)
