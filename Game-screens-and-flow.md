@@ -1,1 +1,1 @@
-![](/Resources/Images/Game Screens and Flow/Pic 01.png)
+![](/Resources/Images/GameScreensAndFlow/Pic01.png)
