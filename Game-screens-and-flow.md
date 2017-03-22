@@ -16,3 +16,17 @@ There are some kinds of the modes game such as single shot, triple shot, salvo s
 - Volley: 
 
 ![](Resources/Images/GameScreensAndFlow/Pic3-Choose-shot-mode.png)
+
+![](Resources/Images/GameScreensAndFlow/Pic4-Choose-boat-position.png)
+
+![](Resources/Images/GameScreensAndFlow/Pic5-Choose-boat-already.png)
+
+![](Resources/Images/GameScreensAndFlow/Pic6-Choose-fire-position.png)
+
+![](Resources/Images/GameScreensAndFlow/Pic7-Fire-correct-spot.png)
+
+![](Resources/Images/GameScreensAndFlow/Pic8-Triple-Shot.png)
+
+![](Resources/Images/GameScreensAndFlow/Pic9-Play-Triple-Shot.png)
+
+![](Resources/Images/GameScreensAndFlow/Pic10-Lost.png)
