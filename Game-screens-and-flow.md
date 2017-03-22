@@ -10,10 +10,10 @@ This is the brief instruction which help people understanding what they can do. 
 
 The battleship game offers a variety of modes game such as single shot, triple shot, salvo shot and the last one is volley. In which: 
 
-- Single shot: users can fire one shot each turn.
-- Triple shot: 
-- Salvo shot: 
-- Volley: 
+- Single shot: you can fire enemy one shot each turn.
+- Triple shot: each users can fire three times for each turn.
+- Salvo shot: you can fire enemy based on the number of your ships. If enemy's ship is destroyed by your ship's fire, you can recover one boat.
+- Volley: you will have no turn if you shot deflection.
 
 ![](Resources/Images/GameScreensAndFlow/Pic3-Choose-shot-mode.png)
 
