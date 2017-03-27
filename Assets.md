@@ -6,7 +6,7 @@ Visuals:
   *10X10 Grid overlay  
   *Fire sprite
 
-Audio: 
+Audio:  
   *Background music  
   *Ship firing sound effect  
   *Hit sound effect  
