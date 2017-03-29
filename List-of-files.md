@@ -24,6 +24,10 @@ In the Model folder:
 * SeaGrid.vb
 * SeaGridAdapter.vb
 * Ship.vb
+     - 
 * ShipName.vb
+     - Shows the ship names and the number of tiles associated with it.
 * Tile.vb
+     - Knows the tiles location on the grid and can check if a ship is on that tile and if a tile has been shot at before, then shows an error if the same tile has been shot twice.
 * TileView.vb
+     - Outlines the different types of tiles that can be displayed, hit, miss, sea and ship.
