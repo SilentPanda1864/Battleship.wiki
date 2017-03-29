@@ -20,11 +20,15 @@ In the Model folder:
 * Direction.vb
 * ISeaGrid.vb
 * Player.vb
+     - Sets the grid of the enemy player, sets the enemies ships as hidden and the players ships as visible, makes sure all ships are deployed, checks if all ships are destroyed, records the number of shots made, shot hit and shots missed and the overall score. Allows the computer to fire, randomised x and y, randomised placement of ships.
 * ResultOfAttack.vb
+     - Gives a list off the result of an attack on a tile, Hit, Miss, Destroyed, Already shot and game over.
 * SeaGrid.vb
+     - Sets the width and the height of the grid, redraws the grid if ISeaGrid.changed, Finds the number of ships destroyed, checks for all ships to be deployed, shows the coordinates of the tile, Makes an array with empty tiles, allows ships to be placed and moved within the grid and puts information in the array, ADDship adds a ship into the grid, HITtile handles what happens when that tile is selected and then the result(hit, miss, sunk, shotalready).
 * SeaGridAdapter.vb
+     - Redraws the gird after a change in the ship location, changing it from a ship tile to a sea tile.
 * Ship.vb
-     - 
+     - Holds all the information about the ship including the ship name, size of the ship, number of hits taken, its location and if the ship has been deployed of destroyed.
 * ShipName.vb
      - Shows the ship names and the number of tiles associated with it.
 * Tile.vb
