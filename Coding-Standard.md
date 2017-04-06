@@ -6,7 +6,7 @@ These are some practices and guidelines which apply across languages. Contributo
 - Create simple methods and functions which take in less parameters.
 
 # Performance
-- Write code that has a purpose
+- Write code that has a purpose.
 
 # Names
 - Follow language conventions.
