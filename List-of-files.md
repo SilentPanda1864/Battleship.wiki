@@ -21,14 +21,22 @@ List of files:
   - This includes a number of utility methods for drawing and interacting with the mouse. Checks whether the mouse is in a given rectangle in the 10x10 grid. It also draws the grid, the players ships, the locations of attacks made and where the player has hit enemy ships. Draws the background, displays messages to the screen.  
 
 In the Model folder:
-* AIHardPlayer.vb
-* AIMediumPlayer.vb
-* AIOption.vb
-* AIPlayer.vb
-* AttackResult.vb
-* BattleShipsGame.vb
-* Direction.vb
-* ISeaGrid.vb
+* AIHardPlayer.vb  
+  - This is the Hard difficulty player. This player knows the directions of ships when it has found two ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. If the ship is still not destroyed it will know that it has hit multiple ships. It will then try to destroy all surrounding tiles. 
+* AIMediumPlayer.vb  
+  - This is the Medium difficulty player. This player will try to destroy ships if it has found one. It has two states, searching and targeting a ship it has found. 
+* AIOption.vb  
+  - This contains the different AI levels, Easy, Medium, Hard.
+* AIPlayer.vb  
+  - This is the players opponent. It randomly deploys ships and generates coordinates to fire at tiles. 
+* AttackResult.vb  
+  - This gives information about the last attack made. 
+* BattleShipsGame.vb  
+   - This controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if players are destroyed.
+* Direction.vb  
+  - This controls the direction the ship can be orientated during the deployment phase.
+* ISeaGrid.vb  
+  - This defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.
 * Player.vb
      - Sets the grid of the enemy player, sets the enemies ships as hidden and the players ships as visible, makes sure all ships are deployed, checks if all ships are destroyed, records the number of shots made, shot hit and shots missed and the overall score. Allows the computer to fire, randomised x and y, randomised placement of ships.
 * ResultOfAttack.vb
