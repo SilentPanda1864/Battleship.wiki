@@ -1,5 +1,6 @@
 List of files:
-* DeploymentController.vb
+* DeploymentController.vb  
+- This controls the players actions when they are initially deploying the battleships. It handles the user input for the deployment phase (Selecting ships, deploying ships, changing the direction of ships). If the user clicks on the screen, it checks to see if it is within the deployment grid and if so it deploys the currently selected ship. It draws the deployment screen showing the field and the ships the player can deploy. Identifies the ship that the user is hovering over and selects it.
 * DiscoveryController.vb
 * EndingGameController.vb
 * GameController.vb
